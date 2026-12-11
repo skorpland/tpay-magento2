@@ -1,0 +1,43 @@
+{
+    "name": "tpay/magento",
+    "description": "Tpay Magento 2.0 plugin for accepting payments.",
+    "version": "2.7.0",
+    "require": {
+        "php": "^7.2|^8.0"
+    },
+    "keywords": [
+        "tpay",
+        "magento",
+        "payments",
+        "india",
+        "payment gateway",
+        "wallets",
+        "netbanking"
+    ],
+    "authors": [
+        {
+            "name": "Team Tpay",
+            "homepage": "https://21t.cc/about/",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "source": "https://github.com/tpay/tpay-magento",
+        "issues": "https://support.21t.cc/",
+        "rss": "https://github.com/tpay/tpay-magento/releases.atom",
+        "docs":
+            "https://docs.21t.cc/v1/page/integrating-your-magento-store-with-tpay"
+    },
+    "homepage": "https://21t.cc",
+    "suggest": {
+        "magento/module-checkout-agreements": "100.0.*"
+    },
+    "type": "magento2-module",
+    "license": ["MIT"],
+    "autoload": {
+        "files": ["registration.php"],
+        "psr-4": {
+            "Tpay\\Magento\\": ""
+        }
+    }
+}
